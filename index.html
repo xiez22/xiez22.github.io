@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Zhe Xie — PhD Candidate at Tsinghua University. Research in Multimodal LLM (Post-Training, Alignment & Reasoning) and its AIOps (Anomaly Detection, Root Cause Analysis) applications." />
+  <meta name="description" content="Zhe Xie — PhD Candidate at Tsinghua University. Research in foundation model and multimodal LLM post-training, reasoning, agentic RL, and AIOps." />
   <title>Zhe Xie — Academic Homepage</title>
 
   <!-- Google Fonts -->
@@ -88,28 +88,30 @@
             I am a Ph.D. candidate in the Department of Computer Science and Technology at
             <strong>Tsinghua University</strong>, advised by Professor
             <a href="https://netman.aiops.org/~peidan/" target="_blank" rel="noopener noreferrer">Dan Pei</a>.
-            My research lies at the intersection of <strong>Multimodal Large Language Models</strong> (Post-Training, Alignment & Reasoning) and their applications in AIOps (Anomaly Detection, Root Cause Analysis).
+            My research focuses on <strong>post-training and reasoning for multimodal large language models</strong>.
+            I have end-to-end experience bringing new modalities such as time series into LLMs,
+            spanning data construction, SFT alignment, RLVR, agentic RL, inference, and deployment.
           </p>
           <p>
-            My recent research interest is enabling LLMs to natively understand and reason
-            over the AIOps data (e.g., time series). <em><a href="https://github.com/NetManAIOps/ChatTS" target="_blank" rel="noopener noreferrer">ChatTS</a></em> introduced one of the first multimodal
-            LLM that treats time series as a first-class modality. <em><a href="https://netman.aiops.org/wp-content/uploads/2026/01/foundroot_camera_ready.pdf" target="_blank" rel="noopener noreferrer">FoundRoot</a></em>
-            presents one of the first LLM-based foundation models for root cause analysis, deployed in
-            production.
+            Through <em><a href="https://github.com/NetManAIOps/ChatTS" target="_blank" rel="noopener noreferrer">ChatTS</a></em>,
+            I explored early directions in native time-series understanding and reasoning for multimodal LLMs.
+            More recently, I have been working on LLM post-training across SFT, RL, and OPD/MOPD.
           </p>
           <p>
             Prior to Tsinghua, I received my B.S. in Computer Science and Technology from
             <strong>Shanghai Jiao Tong University</strong> (GPA 3.98/4.3, Rank 4/147) in 2022,
             where I was a member of the <strong>Zhiyuan Honors Engineering Program</strong> (致远工科荣誉计划).
-            I have held research internships at <strong>ByteDance</strong> and <strong>eBay</strong>,
-            where several of my algorithms have been deployed in production systems.
+            I have held research internships at <strong>Moonshot AI</strong>, <strong>ByteDance</strong>, and <strong>eBay</strong>.
+            Across these roles, I have worked on foundation-model post-training, multimodal reasoning, and AIOps,
+            with several algorithms deployed in production systems.
           </p>
         </div>
 
         <div class="tags">
           <span class="tag">Multimodal LLM</span>
-          <span class="tag">Post Training</span>
+          <span class="tag">Foundation Model Post-Training</span>
           <span class="tag">Multimodal Alignment and Reasoning</span>
+          <span class="tag">Agentic RL</span>
           <span class="tag">Root Cause Analysis</span>
           <span class="tag">AIOps</span>
         </div>
@@ -200,7 +202,7 @@
             </div>
             <p class="pub-highlight">
               One of the first multimodal LLMs supporting time series as a numerical modality (TS-MLLM), enabling <strong>general understanding and reasoning</strong> over continuous numerical signals via SFT-based alignment rather than traditional forecasting or anomaly detection. Supports MTS, variable-length and complex numerical reasoning, outperforming text/image-based approaches such as GPT-4o. Built with controllable multimodal synthetic data, extending Qwen2.5/3 to incorporate numerical tokens, with a complete SFT and inference pipeline integrated into vLLM.
-              <br><strong>GitHub Stars: 440+; Hugginface Stars: 140+; Citations: 70+; Model Downloads: 20,000+</strong> (Mar. 2026).
+              <br><strong>GitHub Stars: 460+; Hugging Face Stars: 140+; Citations: 110+; Model Downloads: 100,000+</strong> (Jul. 2026).
             </p>
             <div class="pub-links">
               <a href="https://netman.aiops.org/wp-content/uploads/2025/05/VLDB_2025_Camera_Ready-1.pdf"
@@ -424,6 +426,17 @@
 
           <div class="exp-entry">
             <div class="exp-main">
+              <span class="exp-org">Moonshot AI (Kimi)</span>
+              <span class="exp-role">RL Team Intern</span>
+              <p class="exp-topic">Post-Training</p>
+              <p class="exp-note">Contribute to end-to-end post-training for Kimi foundation models across SFT, RL, and OPD/MOPD.</p>
+              <p class="exp-note">My work spans data and benchmark construction, training experiments, and evaluation.</p>
+            </div>
+            <span class="exp-period">May 2026 – Present</span>
+          </div>
+
+          <div class="exp-entry">
+            <div class="exp-main">
               <span class="exp-org">ByteDance</span>
               <span class="exp-role">Research Intern</span>
               <p class="exp-topic">Time Series Multimodal Large Language Models</p>
@@ -431,7 +444,7 @@
               <p class="exp-note"><strong>· FoundRoot</strong>: One of the first RL-based LLM foundation models for root cause analysis.</p>
               <p class="exp-note"><strong>· ThinkTime (under review)</strong>: Achieving "Thinking with Time Series" with interleaved deep thinking of time series and Python tool use in LLM.</p>
             </div>
-            <span class="exp-period">Aug. 2024 – Present</span>
+            <span class="exp-period">Aug. 2024 – May 2026</span>
           </div>
 
           <div class="exp-entry">
@@ -529,7 +542,7 @@
 
       <!-- Footer -->
       <footer class="footer">
-        <p>© <span id="year"></span> Zhe Xie &nbsp;·&nbsp; Last updated Mar. 2026</p>
+        <p>© <span id="year"></span> Zhe Xie &nbsp;·&nbsp; Last updated Jul. 2026</p>
       </footer>
 
     </main><!-- /.main-content -->

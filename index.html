@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Zhe Xie — PhD Candidate at Tsinghua University. Research in LLM post-training, multimodal reasoning, agentic RL, and AIOps." />
+  <meta name="description" content="Zhe Xie, PhD candidate at Tsinghua University. Research on LLM post-training, agentic RL, and reasoning. Kimi K3 contributor working on OPD and coding." />
   <meta name="google-site-verification" content="kJYt2S7vpWmejdtPTaNtxQr26yesqZrQGswqZe23kS8" />
   <title>Zhe Xie - Tsinghua University</title>
 
@@ -56,9 +56,6 @@
            target="_blank" rel="noopener noreferrer" class="contact-link ext-link">
           Google Scholar ↗
         </a>
-        <a href="cv.pdf" target="_blank" class="contact-link cv-link">
-          CV (in Chinese) ↗
-        </a>
       </div>
     </aside>
 
@@ -72,7 +69,6 @@
         <div class="mobile-links">
           <a href="mailto:xiez22@mails.tsinghua.edu.cn" class="contact-link">xiez22@mails.tsinghua.edu.cn</a>
           <a href="https://scholar.google.com/citations?user=NbXMQfEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="contact-link ext-link">Google Scholar ↗</a>
-          <a href="cv.pdf" target="_blank" class="contact-link cv-link">CV (PDF) ↗</a>
         </div>
       </div>
 
@@ -89,31 +85,49 @@
             I am a Ph.D. candidate in the Department of Computer Science and Technology at
             <strong>Tsinghua University</strong>, advised by Professor
             <a href="https://netman.aiops.org/~peidan/" target="_blank" rel="noopener noreferrer">Dan Pei</a>.
-            My research focuses on <strong>multimodal LLM alignment and reasoning</strong>.
-            I have end-to-end experience bringing new modalities such as time series into LLMs,
-            spanning data construction, SFT alignment, RLVR, agentic RL, inference, and deployment.
+            My research focuses on <strong>LLM post-training, reasoning, and agentic reinforcement learning</strong>,
+            spanning data construction, evaluation, SFT, RLVR, and OPD/MOPD.
           </p>
+        </div>
+
+        <h3 class="subsection-title research-heading">Research Highlights</h3>
+        <ul class="research-highlights">
+          <li>
+            <h4>LLM post-training at scale</h4>
+            <p>I contributed to <strong>Kimi K3</strong> through on-policy distillation (OPD) and reinforcement learning for coding.</p>
+          </li>
+          <li>
+            <h4>Agentic RL and reasoning</h4>
+            <p>In <strong>FoundRoot</strong>, I used GRPO with verifiable rewards to train LLMs to diagnose failures.
+              In <strong>ThinkTime</strong>, I trained agents to use Python to inspect time series as they reason.</p>
+          </li>
+          <li>
+            <h4>Data, evaluation, and deployment</h4>
+            <p>For <a href="https://github.com/NetManAIOps/ChatTS" target="_blank" rel="noopener noreferrer">ChatTS</a>,
+              I built the pipeline for synthetic data generation, supervised fine-tuning, evaluation, and deployment with vLLM.</p>
+          </li>
+        </ul>
+
+        <div class="prose">
           <p>
-            Through <em><a href="https://github.com/NetManAIOps/ChatTS" target="_blank" rel="noopener noreferrer">ChatTS</a></em>,
-            I explored early directions in native time-series understanding and reasoning for multimodal LLMs.
-            More recently, I have been working on LLM post-training across SFT, RL, and OPD/MOPD.
+            I have published <strong>six first-author papers at CCF-A venues</strong> (including shared first authorship),
+            with research adopted in production systems.
+            ChatTS has received <strong>500+ GitHub stars</strong> and <strong>100,000+ model downloads</strong>.
           </p>
           <p>
             Prior to Tsinghua, I received my B.S. in Computer Science and Technology from
             <strong>Shanghai Jiao Tong University</strong> (GPA 3.98/4.3, Rank 4/147) in 2022,
             where I was a member of the <strong>Zhiyuan Honors Engineering Program</strong> (致远工科荣誉计划).
             I have held research internships at <strong>Moonshot AI</strong>, <strong>ByteDance</strong>, and <strong>eBay</strong>.
-            Several algorithms from these experiences have been deployed in production systems.
           </p>
         </div>
 
         <div class="tags">
-          <span class="tag">Multimodal LLM</span>
           <span class="tag">LLM Post-Training</span>
-          <span class="tag">Multimodal Alignment and Reasoning</span>
+          <span class="tag">OPD / MOPD</span>
           <span class="tag">Agentic RL</span>
-          <span class="tag">Root Cause Analysis</span>
-          <span class="tag">AIOps</span>
+          <span class="tag">Coding RL</span>
+          <span class="tag">RLVR</span>
         </div>
       </section>
 
@@ -131,7 +145,7 @@
           <div class="news-item">
             <span class="news-date">May 2026</span>
             <p class="news-text">
-              Joined <strong>Moonshot AI (Kimi)</strong> as an RL Team Intern, working on LLM post-training.
+              Joined the <strong>RL Team at Moonshot AI (Kimi)</strong>, working on base-model post-training.
             </p>
           </div>
 
@@ -159,9 +173,9 @@
           </div>
 
           <div class="news-item">
-            <span class="news-date">Sep. 2024</span>
+            <span class="news-date">Aug. 2024</span>
             <p class="news-text">
-              Joined <strong>ByteDance</strong> as a Research Intern, focusing on time series MLLMs.
+              Joined <strong>ByteDance</strong> as a Research Intern, working on LLM reasoning, SFT, and reinforcement learning.
             </p>
           </div>
 
@@ -208,8 +222,10 @@
               <span class="ccf-badge">CCF-A</span>
             </div>
             <p class="pub-highlight">
-              One of the first multimodal LLMs supporting time series as a numerical modality (TS-MLLM), enabling <strong>general understanding and reasoning</strong> over continuous numerical signals via SFT-based alignment rather than traditional forecasting or anomaly detection. Supports MTS, variable-length and complex numerical reasoning, outperforming text/image-based approaches such as GPT-4o. Built with controllable multimodal synthetic data, extending Qwen2.5/3 to incorporate numerical tokens, with a complete SFT and inference pipeline integrated into vLLM.
-              <br><strong>GitHub Stars: 460+; Hugging Face Stars: 140+; Citations: 110+; Model Downloads: 100,000+</strong> (Jul. 2026).
+              Enables LLMs to understand and reason over numerical time series through <strong>controllable synthetic data and SFT</strong>.
+              Built the data-generation, training, evaluation, and inference pipeline on Qwen2.5/3,
+              with vLLM support for variable-length inputs and OpenAI-compatible API deployment.
+              <br><strong>500+ GitHub stars and 100,000+ model downloads.</strong>
             </p>
             <div class="pub-links">
               <a href="https://netman.aiops.org/wp-content/uploads/2025/05/VLDB_2025_Camera_Ready-1.pdf"
@@ -254,7 +270,9 @@
               <span class="ccf-badge">CCF-A</span>
             </div>
             <p class="pub-highlight">
-              We use RL to build one of the first LLM-based foundation models for root cause analysis, which has been deployed online.
+              Improves root cause reasoning through <strong>structured deep thinking and reinforcement learning</strong>.
+              Combines reasoning-data construction, warm-up SFT, and GRPO with verifiable process and outcome rewards
+              to reduce omitted evidence and improve generalization to unseen failures. Deployed in production.
             </p>
             <div class="pub-links">
               <a href="https://netman.aiops.org/wp-content/uploads/2026/01/foundroot_camera_ready.pdf"
@@ -339,7 +357,7 @@
               <span class="ccf-badge">CCF-A</span>
             </div>
             <p class="pub-highlight">
-              Models traces as graphs for more accurate anomaly detection. <strong>Citations: 50+</strong> (Mar. 2026).
+              Models traces as graphs for more accurate anomaly detection. <strong>Citations: 80+.</strong>
             </p>
             <div class="pub-links">
               <a href="https://netman.aiops.org/wp-content/uploads/2023/02/TraceVAE.pdf"
@@ -368,7 +386,7 @@
               <span class="ccf-badge">CCF-A</span>
             </div>
             <p class="pub-highlight">
-              VAE for sequential recommendation. <strong>Citations: 140+</strong> (Mar. 2026).
+              Combines adversarial training and contrastive learning for sequential recommendation. <strong>Citations: 160+.</strong>
             </p>
             <div class="pub-links">
               <a href="https://dl.acm.org/doi/pdf/10.1145/3442381.3449873"
@@ -405,6 +423,76 @@
             </div> -->
           </div>
 
+          <div class="pub-entry">
+            <h3 class="pub-title">InfTS-LLM: Aligning Streaming Time Series With LLMs for Beyond-Context Question Answering</h3>
+            <p class="pub-authors">
+              Wei Li, <strong>Zhe Xie</strong>, Xinli Hao, Chenglong Li, Bin Yang, Dan Pei, Christian S. Jensen, Xiaofeng Meng
+            </p>
+            <div class="pub-meta">
+              <span class="venue">TKDE 2026 — IEEE Transactions on Knowledge and Data Engineering</span>
+              <span class="ccf-badge">CCF-A</span>
+            </div>
+            <div class="pub-links">
+              <a href="https://doi.org/10.1109/TKDE.2026.3753132" target="_blank" rel="noopener noreferrer" class="pub-link-btn">IEEE Xplore ↗</a>
+            </div>
+          </div>
+
+          <div class="pub-entry">
+            <h3 class="pub-title">TimeSense: Decoupling Modality Learning for Robust Time Series Reasoning</h3>
+            <p class="pub-authors">
+              Zhirui Zhang, Changhua Pei, Tianyi Gao, <strong>Zhe Xie</strong>, Yibo Hao, Zhaoyang Yu,
+              Longlong Xu, Tong Xiao, Jing Han, Gaogang Xie, Dan Pei
+            </p>
+            <div class="pub-meta">
+              <span class="venue">EMNLP 2026 — Conference on Empirical Methods in Natural Language Processing</span>
+            </div>
+            <div class="pub-links">
+              <a href="https://aclanthology.org/2026.emnlp-main.1216/" target="_blank" rel="noopener noreferrer" class="pub-link-btn">ACL Anthology ↗</a>
+            </div>
+          </div>
+
+          <div class="pub-entry">
+            <h3 class="pub-title">From Time Series Analysis to Question Answering: A Survey in the LLM Era</h3>
+            <p class="pub-authors">
+              Wei Li, <strong>Zhe Xie</strong>, Yuxuan Liang, Xinli Hao, Yunyao Cheng, Dan Pei, Xiaofeng Meng
+            </p>
+            <div class="pub-meta">
+              <span class="venue">IJCAI 2026 — International Joint Conference on Artificial Intelligence</span>
+              <span class="ccf-badge">CCF-A</span>
+            </div>
+            <div class="pub-links">
+              <a href="https://www.ijcai.org/proceedings/2026/877" target="_blank" rel="noopener noreferrer" class="pub-link-btn">Proceedings ↗</a>
+            </div>
+          </div>
+
+          <div class="pub-entry">
+            <h3 class="pub-title">Taming the Recent-Data Bias: Towards Robust Time Series Forecasting with Global Context</h3>
+            <p class="pub-authors">
+              Longlong Xu, Zeyan Li, Xiao He, Zhaoyang Yu, Changhua Pei, <strong>Zhe Xie</strong>,
+              Zijun Dou, Tieying Zhang, Dan Pei
+            </p>
+            <div class="pub-meta">
+              <span class="venue">ICML 2026 — The 43rd International Conference on Machine Learning</span>
+              <span class="ccf-badge">CCF-A</span>
+            </div>
+            <div class="pub-links">
+              <a href="https://proceedings.mlr.press/v306/xu26ab.html" target="_blank" rel="noopener noreferrer" class="pub-link-btn">Proceedings ↗</a>
+            </div>
+          </div>
+
+          <div class="pub-entry" id="kimi-k3">
+            <h3 class="pub-title">Kimi K3: Open Frontier Intelligence</h3>
+            <p class="pub-authors">Kimi Team (including <strong>Zhe Xie</strong>)</p>
+            <div class="pub-meta">
+              <span class="venue">Moonshot AI Technical Report, 2026 · arXiv:2607.24653</span>
+            </div>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/2607.24653" target="_blank" rel="noopener noreferrer" class="pub-link-btn">arXiv ↗</a>
+              <a href="https://arxiv.org/pdf/2607.24653" target="_blank" rel="noopener noreferrer" class="pub-link-btn">PDF ↗</a>
+              <a href="https://github.com/MoonshotAI/Kimi-K3" target="_blank" rel="noopener noreferrer" class="pub-link-btn code-btn">GitHub ↗</a>
+            </div>
+          </div>
+
         </div><!-- /.pub-list -->
 
         <!-- Google Scholar link -->
@@ -435,9 +523,17 @@
             <div class="exp-main">
               <span class="exp-org">Moonshot AI (Kimi)</span>
               <span class="exp-role">RL Team Intern</span>
-              <p class="exp-topic">Post-Training</p>
-              <p class="exp-note">Contribute to Kimi across SFT, RL, and OPD/MOPD.</p>
-              <p class="exp-note">My work spans data and benchmark construction, training experiments, and evaluation.</p>
+              <p class="exp-topic">Base-Model Post-Training · Kimi K3 Technical Report Contributor</p>
+              <ul class="exp-details">
+                <li><strong>Coding RL</strong> — I worked on improving Kimi’s performance on a software engineering (SWE) benchmark.
+                  I also helped develop an agentic judge to assess the behavioral correctness of code patches
+                  and a pipeline for synthesizing SWE training environments.</li>
+                <li><strong>MOPD</strong> — I integrated agent environments, monitored training, and tested data mixtures
+                  and partial rollouts for Kimi K3.</li>
+                <li><strong>Time-aware search and identity robustness</strong> — I built training data and evaluations for both tasks.
+                  On our search benchmark, date-conditioned training examples, SFT, and agentic RL reduced
+                  hallucinations caused by outdated search results.</li>
+              </ul>
             </div>
             <span class="exp-period">May 2026 – Present</span>
           </div>
@@ -446,10 +542,15 @@
             <div class="exp-main">
               <span class="exp-org">ByteDance</span>
               <span class="exp-role">Research Intern</span>
-              <p class="exp-topic">Time Series Multimodal Large Language Models</p>
-              <p class="exp-note"><strong>· ChatTS</strong>: One of the first LLM-based foundation models for time series multimodal analysis.</p>
-              <p class="exp-note"><strong>· FoundRoot</strong>: One of the first RL-based LLM foundation models for root cause analysis.</p>
-              <p class="exp-note"><strong>· ThinkTime (under review)</strong>: Achieving "Thinking with Time Series" with interleaved deep thinking of time series and Python tool use in LLM.</p>
+              <p class="exp-topic">LLM Reasoning, SFT, and Agentic RL · ByteBrain Team</p>
+              <ul class="exp-details">
+                <li><strong>ChatTS (VLDB 2025):</strong> Built controllable synthetic QA data,
+                  Qwen-based SFT training, and vLLM inference support for native time-series understanding and numerical reasoning.</li>
+                <li><strong>FoundRoot (ICSE 2026):</strong> Designed structured reasoning data and
+                  GRPO / RLVR training for root cause analysis, with production deployment.</li>
+                <li><strong>ThinkTime (under review):</strong> Developed ThinkRefine to improve tool-use trajectory consistency;
+                  extended TRL / Open-R1 with Python tool execution, observation feedback, and multi-turn GRPO rollouts.</li>
+              </ul>
             </div>
             <span class="exp-period">Aug. 2024 – May 2026</span>
           </div>
@@ -458,7 +559,7 @@
             <div class="exp-main">
               <span class="exp-org">China Unicom Software Research Institute</span>
               <span class="exp-role">Research Intern</span>
-              <p class="exp-topic">Corpus Construction and Fine-tuning for Customer Service Dialogue Models</p>
+              <p class="exp-topic">Supervised Fine-Tuning (SFT) and Training Data Synthesis</p>
               <p class="exp-note">Results deployed in production</p>
             </div>
             <span class="exp-period">Jul. – Aug. 2024</span>
@@ -471,7 +572,7 @@
               <p class="exp-topic">AIOps</p>
               <p class="exp-note">3 first-author CCF-A papers; results deployed in engineering</p>
             </div>
-            <span class="exp-period">Nov. 2021 – Feb. 2023 &amp; Apr. 2023 – Jun. 2024</span>
+            <span class="exp-period">Nov. 2021 – Feb. 2023<br>Apr. 2023 – Aug. 2024</span>
           </div>
 
         </div>
@@ -484,7 +585,7 @@
             <div class="exp-main">
               <span class="exp-org">Tsinghua University</span>
               <p class="exp-topic">Ph.D. in Computer Science and Technology</p>
-              <p class="exp-note">Advisor: Prof. Dan Pei · Research: Multimodal LLM, Anomaly Detection, Root Cause Analysis</p>
+              <p class="exp-note">Advisor: Prof. Dan Pei · Research: LLM Post-Training, Reinforcement Learning, and Agents</p>
             </div>
             <span class="exp-period">Sep. 2022 – Expected Jun. 2027</span>
           </div>
@@ -513,10 +614,17 @@
 
         <div class="honors-list">
           <div class="honor-entry">
-            <span class="honor-year">2023, 2024</span>
+            <span class="honor-year">2023, 2024, 2026</span>
             <div>
               <span class="honor-name">First-Class Scholarship</span>
               <span class="honor-org">— Tsinghua University</span>
+            </div>
+          </div>
+          <div class="honor-entry">
+            <span class="honor-year">2021</span>
+            <div>
+              <span class="honor-name">CCF Outstanding Undergraduate Award</span>
+              <span class="honor-org">— China Computer Federation</span>
             </div>
           </div>
           <div class="honor-entry">
@@ -544,12 +652,15 @@
           <span class="tag">LLaMA-Factory</span>
           <span class="tag">vLLM</span>
           <span class="tag">TRL</span>
+          <span class="tag">Open-R1</span>
+          <span class="tag">GRPO</span>
+          <span class="tag">SFT / RLVR</span>
         </div>
       </section>
 
       <!-- Footer -->
       <footer class="footer">
-        <p>© <span id="year"></span> Zhe Xie &nbsp;·&nbsp; Last updated Jul. 2026</p>
+        <p>© <span id="year"></span> Zhe Xie &nbsp;·&nbsp; Last updated Dec. 2026</p>
       </footer>
 
     </main><!-- /.main-content -->

@@ -11,16 +11,8 @@ zhe-xie-homepage/
 ├── index.html      # Main page
 ├── style.css       # All styles
 ├── script.js       # Active nav + footer year
-├── cv.pdf          # ← Place your CV PDF here (see below)
 └── README.md       # This file
 ```
-
----
-
-## How to Add Your CV
-
-Place your CV PDF file in this folder and name it **`cv.pdf`**.  
-The "Curriculum Vitae (PDF)" link in the sidebar will automatically point to it.
 
 ---
 
